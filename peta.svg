@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 296">
+<defs><pattern id="g" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.1" fill="#8eafa0" opacity=".5"/></pattern></defs>
+<path fill="#dbefdf" d="M0 0H600V296H0z"/><path fill="url(#g)" d="M0 0H600V296H0z"/>
+<g fill="none" stroke-width="3"><path stroke="#587cce" d="M300 147C190 147 240 74 130 74M130 74H-5"/><path stroke="#d69041" d="M300 147C175 147 239 225 113 225H-5"/><path stroke="#268778" d="M300 147C404 147 364 68 475 68S555 27 605 27M300 147C404 147 364 218 475 218S555 263 605 263"/></g>
+<g font-family="Arial,sans-serif" font-size="19" text-anchor="middle" fill="#193931">
+<rect x="222" y="121" width="156" height="62" rx="20" fill="#193931" opacity=".15"/><rect x="222" y="115" width="156" height="62" rx="20" fill="#124c41"/><text x="300" y="154" fill="white" font-size="23" font-weight="bold">Ide utama</text>
+<rect x="75" y="51" width="116" height="46" rx="15" fill="#e1eaff" stroke="#587cce" stroke-width="2"/><text x="133" y="81">Tujuan</text>
+<rect x="54" y="202" width="128" height="46" rx="15" fill="#ffe8bf" stroke="#d69041" stroke-width="2"/><text x="118" y="232">Catatan</text>
+<g fill="#f8fff9" stroke="#268778" stroke-width="2"><rect x="411" y="45" width="126" height="46" rx="15"/><rect x="412" y="195" width="122" height="46" rx="15"/></g><text x="474" y="75">Rencana</text><text x="473" y="225">Langkah</text></g></svg>
